@@ -10,3 +10,6 @@
 [submodule "mass-reencode"]
 	path = mass-reencode
 	url = https://github.com/NotVibeCodedSlop/mass-reencode.git
+[submodule "xdg-portal-kde-file-picker-rs"]
+	path = xdg-portal-kde-file-picker-rs
+	url = https://github.com/NotVibeCodedSlop/xdg-portal-kde-file-picker-rs.git
