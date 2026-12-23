@@ -13,3 +13,6 @@
 [submodule "xdg-portal-kde-file-picker-rs"]
 	path = xdg-portal-kde-file-picker-rs
 	url = https://github.com/NotVibeCodedSlop/xdg-portal-kde-file-picker-rs.git
+[submodule "madbfs_automount"]
+	path = madbfs_automount
+	url = https://github.com/NotVibeCodedSlop/madbfs_automount.git
